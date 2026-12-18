@@ -54,7 +54,7 @@ Yes. Tap **Explore demo** on the first screen, or **Explore demo mode** in Setti
 
 ### How do I move my bills to another app or keep a backup?
 
-Use **Settings > Export bills data** to save a JSON file. You can bring it back in with **Settings > Import bills file**.
+Use **Settings > Export bills data** to save a JSON file. You can bring it back in with **Settings > Restore from a backup**.
 
 ### How do I delete my data?
 
